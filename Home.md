@@ -1,7 +1,8 @@
 Welcome to the kickermost wiki!
 
 **Open Tasks:**  
-1. ~~Parse the RSS-Feed for WorldCup live tickers~~
+# ~~Parse the RSS-Feed for WorldCup live tickers~~
+# aa
 
 ~~2. Implement the PollingThread~~  
 ~~2.1 Scan the RSS-Feed by using the RssParser~~  
