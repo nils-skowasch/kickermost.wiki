@@ -1,6 +1,6 @@
 Welcome to the kickermost wiki!
 
-**Open Tasks:**
+**Open Tasks:**  
 1. ~~Parse the RSS-Feed for WorldCup live tickers~~
 
 ~~2. Implement the PollingThread~~  
