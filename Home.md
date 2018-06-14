@@ -3,10 +3,10 @@ Welcome to the kickermost wiki!
 **Open Tasks:**
 1. ~~Parse the RSS-Feed for WorldCup live tickers~~
 
-2. Implement the PollingThread  
-2.1 Scan the RSS-Feed by using the RssParser  
-2.2 Request live ticker data irregularly for each URL in the feed (30-90sec).  
-2.3 Transform the live ticker data into the exchange DTO structure. The PushingThread has to decide, which messages are needed to send to mattermost.
+~~2. Implement the PollingThread~~  
+~~2.1 Scan the RSS-Feed by using the RssParser~~  
+~~2.2 Request live ticker data irregularly for each URL in the feed (30-90sec).~~  
+~~2.3 Transform the live ticker data into the exchange DTO structure. The PushingThread has to decide, which messages are needed to send to mattermost.~~  
 
 3. Implement the PushingThread  
 3.1 Regularly scan the exchange DTOs for new liver-ticker requests to send  
