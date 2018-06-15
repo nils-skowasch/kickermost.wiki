@@ -13,6 +13,6 @@ Welcome to the kickermost wiki!
 3.2 Create a text file in the /kickermost/tmp/ directory for each live ticker, to remember, which requests have been sent to mattermost (to avoid duplicate messages sent to mattermost)
 
 4. Use a properties file to define...  
-4.1 .. the URL of the RSS-Feed  
+~~4.1 .. the URL of the RSS-Feed~~  
 4.2 .. which type of messages should be sent to mattermost. ('ALL' or 'GOAL, RED_CARD, PENALTY', etc)  
-4.3 .. the amount of seconds for the PollingThread to wait until the next request is performed.  
+~~4.3 .. the amount of seconds for the PollingThread to wait until the next request is performed.~~  
